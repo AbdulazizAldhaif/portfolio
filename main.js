@@ -74,11 +74,11 @@
     {
       title: { en: 'Masari', ar: 'مساري' }, tag: { en: 'مساري', ar: 'Masari' },
       kicker: { en: 'SELECTED WORK — 04', ar: 'أعمال مختارة — 04' },
-      meta: { en: 'Turns an IMSIU degree plan into an interactive term-by-term graduation roadmap — team of 3; I owned logic and data quality.', ar: 'يحوّل الخطة الدراسية في جامعة الإمام إلى خارطة تخرج تفاعلية فصلًا بفصل — فريق من 3؛ توليت المنطق وجودة البيانات.' },
+      meta: { en: 'Turns an IMSIU degree plan into an interactive term-by-term graduation roadmap — team of 4; my role: business analysis and data engineering.', ar: 'يحوّل الخطة الدراسية في جامعة الإمام إلى خارطة تخرج تفاعلية فصلًا بفصل — فريق من 4؛ دوري: تحليل الأعمال وهندسة البيانات.' },
       problem: { en: 'Students plan registration from static PDFs and guess at prerequisite chains; one wrong guess delays graduation.', ar: 'يخطط الطلاب لتسجيلهم اعتمادًا على ملفات PDF ثابتة ويخمنون سلاسل المتطلبات السابقة؛ تخمين واحد خاطئ يؤخر التخرج.' },
-      did: { en: 'Extracted the scheduling logic into tested modules with a 49-test CI suite, built prerequisite overrides and fastest-graduation mode, and wrote a validator that cross-checks our data against official PDFs — it caught 4 errors in the university’s own documents.', ar: 'فصلت منطق الجدولة في وحدات مختبرة بحزمة CI من 49 اختبارًا، وبنيت خاصية تجاوز المتطلبات السابقة ووضع أسرع تخرج، وكتبت مدققًا يقارن بياناتنا بملفات PDF الرسمية — فاكتشف 4 أخطاء في وثائق الجامعة نفسها.' },
+      did: { en: 'Built the data pipeline that turns the university’s plan files and course catalog into structured data for all 48 majors, extracted the scheduling logic into tested modules under CI, built prerequisite overrides and fastest-graduation mode, and wrote a validator that cross-checks our data against official PDFs — it caught 4 errors in the university’s own documents.', ar: 'بنيت خط البيانات الذي يحوّل ملفات الخطط وكتالوج المقررات في الجامعة إلى بيانات منظمة لكل التخصصات الـ48، وفصلت منطق الجدولة في وحدات مختبرة ضمن CI، وبنيت خاصية تجاوز المتطلبات السابقة ووضع أسرع تخرج، وكتبت مدققًا يقارن بياناتنا بملفات PDF الرسمية — فاكتشف 4 أخطاء في وثائق الجامعة نفسها.' },
       quote: { en: '<span class="gold">Never trust the source data.</span>', ar: '<span class="gold">لا تثق ببيانات المصدر أبدًا.</span>' },
-      stats: { en: ['DEGREE PLANS', 'TESTS', 'CLOSED ISSUES'], ar: ['خطط دراسية', 'اختبارًا', 'مشكلة مغلقة'] }
+      stats: { en: ['IMSIU MAJORS LIVE', 'TESTS', 'CLOSED ISSUES'], ar: ['تخصصًا متاحًا في جامعة الإمام', 'اختبارًا', 'مشكلة مغلقة'] }
     }
   ];
 
