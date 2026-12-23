@@ -40,7 +40,8 @@
 
   // Order matches the <article class="case"> elements in index.html.
   // Optional fields: stack / cta (translated stack line and button label), statsCap
-  // (caption above the numbers), quote (cards without one omit the decision block).
+  // (caption above the numbers), quote (cards without one omit the decision block),
+  // dates (project period) and didExtra (second paragraph under "What I did").
   const CASES = [
     {
       title: { en: "Sahifat Itma'inn", ar: 'صحيفة اطمئن' }, tag: { en: 'صحيفة اطمئن', ar: "Sahifat Itma'inn" },
@@ -54,17 +55,19 @@
     {
       title: { en: 'Deep Data SA', ar: 'عمق' }, tag: { en: 'عمق', ar: 'Deep Data SA' },
       kicker: { en: 'SELECTED WORK — 02', ar: 'أعمال مختارة — 02' },
-      meta: { en: 'IS strategy case study of a Saudi startup that provides AI solutions to companies — team of 5; I led the team.', ar: 'دراسة حالة في استراتيجية نظم المعلومات لشركة سعودية ناشئة تقدم حلول الذكاء الاصطناعي للشركات — فريق من 5؛ قدت الفريق.' },
-      stack: { en: 'Strategy & Business Models · July 2026', ar: 'مقرر الاستراتيجية ونماذج الأعمال · يوليو 2026' },
+      meta: { en: 'IS strategy case study of a Saudi startup that provides AI solutions to companies and government entities — team of 5; I led the team.', ar: 'دراسة حالة في استراتيجية نظم المعلومات لشركة سعودية ناشئة تقدم حلول الذكاء الاصطناعي للشركات والجهات الحكومية — فريق من 5؛ قدت الفريق.' },
+      stack: { en: 'Strategy & Business Models · Jul – Aug 2026', ar: 'مقرر الاستراتيجية ونماذج الأعمال · يوليو – أغسطس 2026' },
       cta: { en: 'Report & slides ↗', ar: 'التقرير والعرض ↗' },
-      problem: { en: 'A Saudi startup sells AI solutions to companies: what IS strategy sits behind its platform, and what stands between companies and adopting it?', ar: 'شركة سعودية ناشئة تبيع حلول الذكاء الاصطناعي للشركات: ما استراتيجية نظم المعلومات خلف منصتها، وما الذي يحول بين الشركات وتبنّيها؟' },
-      did: { en: 'Led the team that interviewed the founder and CEO in person, analyzed the IS strategy behind their platform, alPlatform.ai, and identified 6 adoption challenges, matching each one with an IS activity.', ar: 'قدت الفريق الذي قابل المؤسس والرئيس التنفيذي حضوريًا، وحلل استراتيجية نظم المعلومات خلف منصتهم alPlatform.ai، وحدد 6 تحديات في التبني وربط كل تحدٍّ منها بنشاط من أنشطة نظم المعلومات.' },
+      problem: { en: 'A Saudi startup offers secure AI to companies and government bodies: what IS strategy sits behind its platform, and what challenges stand in its way?', ar: 'شركة سعودية ناشئة تقدم ذكاءً اصطناعيًا آمنًا للشركات والجهات الحكومية: ما استراتيجية نظم المعلومات خلف منصتها، وما التحديات التي تواجهها؟' },
+      did: { en: 'Led the five-person team: secured the interview with the founder and CEO, prepared the questions, and wrote the report, the slides, and the presentation script. The report analyzes the IS strategy behind alPlatform.ai and matches each of 6 challenges with an IS activity.', ar: 'قدت فريقًا من 5: رتبت المقابلة مع المؤسس والرئيس التنفيذي، وجهزت الأسئلة، وكتبت التقرير والعرض ونص التقديم. يحلل التقرير استراتيجية نظم المعلومات خلف منصة alPlatform.ai، ويربط كل تحدٍّ من 6 تحديات بنشاط من أنشطة نظم المعلومات.' },
+      quote: { en: 'Took the CEO’s same-day slot instead of waiting for a weekend when all five could attend. He was traveling the next day, and his appearance on Thmanyah’s Swalif Business podcast didn’t cover the revenue model, decision rights, or founding story; <span class="gold">only the interview could</span>.', ar: 'أخذت موعد الرئيس التنفيذي في نفس اليوم بدل انتظار عطلة نهاية الأسبوع ليحضر الخمسة كلهم؛ كان مسافرًا في اليوم التالي، ولقاؤه في بودكاست «سوالف بزنس» على ثمانية ما غطّى نموذج الإيرادات ولا صلاحيات القرار ولا قصة التأسيس، <span class="gold">ولا يسدّ هذا النقص إلا المقابلة</span>.' },
       stats: { en: ['FOUNDER INTERVIEW', 'CHALLENGES', 'IS ACTIVITIES', 'TEAM MEMBERS'], ar: ['مقابلة مع المؤسس', 'تحديات', 'أنشطة نظم معلومات', 'أعضاء في الفريق'] }
     },
     {
       title: { en: 'Eidaah', ar: 'إيضاح' }, tag: { en: 'إيضاح', ar: 'Eidaah' },
       kicker: { en: 'SELECTED WORK — 03', ar: 'أعمال مختارة — 03' },
       meta: { en: 'AI study platform for Arabic-speaking university students, built by the Enjaz Club AI team across three versions.', ar: 'منصة مذاكرة بالذكاء الاصطناعي لطلاب الجامعات الناطقين بالعربية، طوّرها فريق الذكاء الاصطناعي في نادي إنجاز عبر ثلاثة إصدارات.' },
+      dates: { en: 'Oct 2025 – Sep 2026', ar: 'أكتوبر 2025 – سبتمبر 2026' },
       problem: { en: 'Course material lives in scattered slides and videos, with no interactive way to study it in Arabic.', ar: 'المحتوى الدراسي مبعثر بين شرائح وفيديوهات، دون طريقة تفاعلية لمذاكرته بالعربية.' },
       did: { en: 'Designed the 13-table database schema and security policies; built login, including Google sign-in set up in Google Cloud Console; built content governance — students upload, admins approve, and a university’s course content can be limited to students who verify that university’s email, so IMSIU content stays with IMSIU students; and built the redesigned analyzer (front end and back end) that turns any PDF or PPTX into a 7-stage guided study flow with auto-graded quizzes.', ar: 'صممت قاعدة البيانات بجداولها الثلاثة عشر وسياسات الأمان، وبنيت تسجيل الدخول ومنه الدخول بحساب Google الذي أعددته في Google Cloud Console، وبنيت حوكمة المحتوى — الطلاب يرفعون والمشرفون يعتمدون، ويمكن قصر محتوى مقررات أي جامعة على طلابها الذين يوثّقون بريدها الجامعي، فمحتوى جامعة الإمام لطلابها فقط — وبنيت المحلل بتصميمه الجديد (الواجهة الأمامية والخلفية) الذي يحول أي ملف PDF أو PPTX إلى مسار مذاكرة موجه من 7 مراحل مع اختبارات مصححة تلقائيًا.' },
       quote: { en: 'Every file is processed by the LLM <span class="gold">once at approval</span> and stored, so AI cost stays flat no matter how many students study it.', ar: 'كل ملف تتم معالجته بالنموذج اللغوي <span class="gold">مرة واحدة عند الاعتماد</span> ثم يُخزَّن، فتبقى تكلفة الذكاء الاصطناعي ثابتة مهما زاد عدد الطلاب.' },
@@ -75,8 +78,10 @@
       title: { en: 'Masari', ar: 'مساري' }, tag: { en: 'مساري', ar: 'Masari' },
       kicker: { en: 'SELECTED WORK — 04', ar: 'أعمال مختارة — 04' },
       meta: { en: 'Turns an IMSIU degree plan into an interactive term-by-term graduation roadmap — team of 4; my role: business analysis and data engineering.', ar: 'يحوّل الخطة الدراسية في جامعة الإمام إلى خارطة تخرج تفاعلية فصلًا بفصل — فريق من 4؛ دوري: تحليل الأعمال وهندسة البيانات.' },
+      dates: { en: 'Aug 2026 – Present', ar: 'أغسطس 2026 – الآن' },
       problem: { en: 'Students plan registration from static PDFs and guess at prerequisite chains; one wrong guess delays graduation.', ar: 'يخطط الطلاب لتسجيلهم اعتمادًا على ملفات PDF ثابتة ويخمنون سلاسل المتطلبات السابقة؛ تخمين واحد خاطئ يؤخر التخرج.' },
       did: { en: 'Built the data pipeline that turns the university’s plan files and course catalog into structured data for all 48 majors, extracted the scheduling logic into tested modules under CI, built prerequisite overrides and fastest-graduation mode, and wrote a validator that cross-checks our data against official PDFs — it caught 4 errors in the university’s own documents.', ar: 'بنيت خط البيانات الذي يحوّل ملفات الخطط وكتالوج المقررات في الجامعة إلى بيانات منظمة لكل التخصصات الـ48، وفصلت منطق الجدولة في وحدات مختبرة ضمن CI، وبنيت خاصية تجاوز المتطلبات السابقة ووضع أسرع تخرج، وكتبت مدققًا يقارن بياناتنا بملفات PDF الرسمية — فاكتشف 4 أخطاء في وثائق الجامعة نفسها.' },
+      didExtra: { en: 'Entered FARQ Hackathon 2026 with a plan to merge Masari and Eidaah, backed by a student survey; selected for the second (workshop) phase as one of 169 teams from 48 universities.', ar: 'المشاركة في هاكاثون فَرق 2026 بخطة لدمج مساري وإيضاح مدعومة باستبيان للطلاب، والتأهل إلى المرحلة الثانية (الورش) ضمن 169 فريقًا من 48 جامعة.' },
       quote: { en: '<span class="gold">Never trust the source data.</span>', ar: '<span class="gold">لا تثق ببيانات المصدر أبدًا.</span>' },
       stats: { en: ['IMSIU MAJORS LIVE', 'TESTS', 'CLOSED ISSUES'], ar: ['تخصصًا متاحًا في جامعة الإمام', 'اختبارًا', 'مشكلة مغلقة'] }
     }
@@ -109,6 +114,7 @@
     alula: { en: 'Full-stack PHP/MySQL tourism site with booking, reviews, and a bilingual chatbot.', ar: 'موقع سياحي متكامل بـ PHP/MySQL مع حجوزات وتقييمات وروبوت محادثة ثنائي اللغة.' },
     sar: { en: 'Responsive front end simulating the Saudi Railways portal, framework-free.', ar: 'واجهة أمامية متجاوبة تحاكي بوابة الخطوط الحديدية السعودية، بدون أطر عمل.' },
     athar: { en: 'Arabic-first e-commerce storefront for a Saudi oud & perfume brand: filterable catalogue, guest cart and checkout with shipping rules, order tracking by order number + phone, and customer reviews. Payments simulated by design. Course project, team of 4: I was the sole developer, coordinated the team, and interviewed Lucidya’s co-founder and CTO for the business plan. Next.js, Tailwind, Supabase with row-level security.', ar: 'متجر إلكتروني يضع العربية أولًا لعلامة سعودية للعود والعطور: كتالوج قابل للتصفية، وسلة وإتمام شراء كضيف مع قواعد شحن، وتتبع الطلب برقم الطلب والجوال، وتقييمات العملاء. الدفع محاكاة مقصودة. مشروع مقرر، فريق من 4: كنت المطور الوحيد، ونسّقت عمل الفريق، وقابلت الشريك المؤسس والمدير التقني لشركة لوسيديا لخطة العمل. Next.js وTailwind وSupabase مع أمان على مستوى الصفوف.' },
+    atharDates: { en: 'Jul – Aug 2026', ar: 'يوليو – أغسطس 2026' },
     contactK: { en: 'CONTACT', ar: 'تواصل' },
     contactTag: { en: 'تحدث معي', ar: 'CONTACT' },
     talk: { en: 'Talk to me', ar: 'تحدث معي' },
@@ -198,6 +204,8 @@
         $('.kicker.gold-dim', caseEl).textContent = T.quoteK[next];
         $('.quote p', caseEl).innerHTML = c.quote[next];
       }
+      if (c.didExtra) $('.did-extra', caseEl).textContent = c.didExtra[next];
+      if (c.dates) $('.dates', caseEl).textContent = c.dates[next];
       if (c.stack) $('.stack', caseEl).textContent = c.stack[next];
       if (c.cta) $('.cta .btn', caseEl).textContent = c.cta[next];
       if (c.statsCap) $('.stats-cap', caseEl).textContent = c.statsCap[next];
@@ -214,6 +222,7 @@
     descs[0].textContent = T.alula[next];
     descs[1].textContent = T.sar[next];
     descs[2].textContent = T.athar[next];
+    $('.dates', alsoSection).textContent = T.atharDates[next];
     // Athar card mirrors the case-title concept: brand text and accent swap languages
     const atharTitle = $('.card-title', descs[2].parentElement);
     const atharAccent = $('.card-ar', atharTitle);
@@ -612,9 +621,9 @@
       ar = $('.case-ar', caseEl), caseMeta = $('.case-meta', caseEl),
       blocks = $$('.block', caseEl), quote = $('.quote', caseEl),
       stats = $('.stats', caseEl), cells = $$('.stat', caseEl),
-      stack = $('.stack', caseEl), cta = $('.cta', caseEl),
+      stack = $('.stack', caseEl), dates = $('.dates', caseEl), cta = $('.cta', caseEl),
       cap = $('.stats-cap', caseEl);
-    // Logo, decision quote and stats caption are optional per card
+    // Logo, decision quote, dates and stats caption are optional per card
     const statsIn = [cap, stats].filter(Boolean);
 
     let rule = quote && $('.q-rule', quote);
@@ -625,7 +634,7 @@
       quote.prepend(rule);
     }
 
-    gsap.set([top, caseMeta, ...blocks, quote, stack, cta].filter(Boolean), { autoAlpha: 0, y: 22 });
+    gsap.set([top, caseMeta, ...blocks, quote, stack, dates, cta].filter(Boolean), { autoAlpha: 0, y: 22 });
     gsap.set(titleRow, { autoAlpha: 1, y: 0 });
     if (logo) gsap.set(logo, { autoAlpha: 0, scale: 0.7 });
     gsap.set(ar, { autoAlpha: 0, x: lang === 'ar' ? -26 : 26 });
@@ -660,7 +669,7 @@
     }
     tl.to(statsIn, { autoAlpha: 1, y: 0, duration: 0.4, stagger: 0.06 }, 0.72)
       .to(cells, { autoAlpha: 1, y: 0, scale: 1, stagger: 0.08 }, 0.77)
-      .to([stack, cta], { autoAlpha: 1, y: 0, stagger: 0.1 }, 0.92);
+      .to([stack, dates, cta].filter(Boolean), { autoAlpha: 1, y: 0, stagger: 0.1 }, 0.92);
     return tl;
   }
 

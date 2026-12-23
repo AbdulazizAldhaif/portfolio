@@ -15,7 +15,7 @@ His name in Arabic is عبدالعزيز الضيف, also written عبد الع�
 ## Selected work
 
 - [Sahifat Itma'inn (صحيفة اطمئن)](https://sahiifh-newspaper.vercel.app): bilingual newspaper platform plus internal newsroom system, built solo.
-- Deep Data SA (عمق): IS strategy case study of a Saudi startup that provides AI solutions to companies, for the Strategy & Business Models course (July 2026). Team of 5; he led the team.
+- Deep Data SA (عمق): IS strategy case study of a Saudi startup that provides AI solutions to companies and government entities, for the Strategy & Business Models course (July – August 2026). Team of 5; he led the team.
 - [Eidaah (إيضاح)](https://eidaah.vercel.app): AI study platform for Arabic-speaking university students, built by the Enjaz Club AI team across three versions.
 - [Masari (مساري)](https://masariplan.com): turns an IMSIU degree plan into an interactive term-by-term graduation roadmap. Team of 4; his role: business analysis and data engineering.
 
@@ -34,6 +34,6 @@ Through LinkedIn, or the WhatsApp and email buttons on the portfolio site.
 عبدالعزيز الضيف طالب في السنة الأخيرة بتخصص نظم المعلومات في جامعة الإمام محمد بن سعود الإسلامية بالرياض، في مسار محلل الأعمال. يحوّل العمليات الفوضوية إلى أنظمة تعمل.
 
 - [صحيفة اطمئن](https://sahiifh-newspaper.vercel.app): منصة صحيفة ثنائية اللغة مع نظام داخلي لغرفة الأخبار، بناء فردي.
-- عمق: دراسة حالة في استراتيجية نظم المعلومات لشركة سعودية ناشئة تقدم حلول الذكاء الاصطناعي للشركات. فريق من 5، وقاد الفريق.
+- عمق: دراسة حالة في استراتيجية نظم المعلومات لشركة سعودية ناشئة تقدم حلول الذكاء الاصطناعي للشركات والجهات الحكومية. فريق من 5، وقاد الفريق.
 - [إيضاح](https://eidaah.vercel.app): منصة مذاكرة بالذكاء الاصطناعي لطلاب الجامعات الناطقين بالعربية، طوّرها فريق الذكاء الاصطناعي في نادي إنجاز عبر ثلاثة إصدارات.
 - [مساري](https://masariplan.com): يحوّل الخطة الدراسية في جامعة الإمام إلى خارطة تخرج تفاعلية فصلًا بفصل. فريق من 4، ودوره: تحليل الأعمال وهندسة البيانات.
