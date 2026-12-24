@@ -2,7 +2,7 @@
 
 Riyadh, Saudi Arabia · Open to relocation · [+966 59 092 0825](tel:+966590920825) · [Save contact](https://abdulaziz-aldhaif.vercel.app/assets/Abdulaziz-Aldhaif.vcf) · [abdulaziz.aldhif@gmail.com](mailto:abdulaziz.aldhif@gmail.com)
 
-[abdulaziz-aldhaif.vercel.app](https://abdulaziz-aldhaif.vercel.app/) · [linkedin.com/in/abdulaziz-aldhaif](https://www.linkedin.com/in/abdulaziz-aldhaif/) · [github.com/AbdulazizAldhaif](https://github.com/AbdulazizAldhaif)
+[abdulaziz-aldhaif.vercel.app](https://abdulaziz-aldhaif.vercel.app/) · [linkedin.com/in/abdulaziz-aldhaif](https://www.linkedin.com/in/abdulaziz-aldhaif) · [github.com/AbdulazizAldhaif](https://github.com/AbdulazizAldhaif)
 
 ## OBJECTIVE
 
@@ -51,7 +51,7 @@ Aug 2026 – Present
 Team of 4 · [masariplan.com](https://masariplan.com/)
 
 - Team-built tool that turns IMSIU study plans into an interactive prerequisite map with what-if planning: deferring courses, summer terms, and credit-hour caps.
-- My role (business analysis and data engineering): owned the decision-support logic and data quality; built the pipeline that turns the university's plan PDFs and course catalog into structured data, now live for all 48 IMSIU majors; wrote a validator that caught 4 errors in the university's own files.
+- My role (business analysis and data engineering): owned the decision-support logic and data quality; built the pipeline that turns the university's plan PDFs and course catalog into structured data, and used it to add 54 of the 57 study plans now live; wrote a validator that caught 4 errors in the university's own files.
 - Entered FARQ Hackathon 2026 with a plan backed by a student survey; selected for the second (workshop) phase as one of 169 teams from 48 universities.
 
 ### Athar (أثر): Arabic e-commerce storefront

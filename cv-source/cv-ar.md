@@ -2,7 +2,7 @@
 
 الرياض · مستعد للانتقال · [+966 59 092 0825](tel:+966590920825) · [حفظ جهة الاتصال](https://abdulaziz-aldhaif.vercel.app/assets/Abdulaziz-Aldhaif.vcf) · [abdulaziz.aldhif@gmail.com](mailto:abdulaziz.aldhif@gmail.com)
 
-[abdulaziz-aldhaif.vercel.app](https://abdulaziz-aldhaif.vercel.app/) · [linkedin.com/in/abdulaziz-aldhaif](https://www.linkedin.com/in/abdulaziz-aldhaif/) · [github.com/AbdulazizAldhaif](https://github.com/AbdulazizAldhaif)
+[abdulaziz-aldhaif.vercel.app](https://abdulaziz-aldhaif.vercel.app/) · [linkedin.com/in/abdulaziz-aldhaif](https://www.linkedin.com/in/abdulaziz-aldhaif) · [github.com/AbdulazizAldhaif](https://github.com/AbdulazizAldhaif)
 
 ## الهدف المهني
 
@@ -51,7 +51,7 @@
 فريق من 4 · [masariplan.com](https://masariplan.com/)
 
 - أداة بناها الفريق تحوّل الخطط الدراسية في جامعة الإمام إلى خريطة متطلبات تفاعلية، مع سيناريوهات «ماذا لو»: تأجيل مقررات، فصل صيفي، وحدود الساعات.
-- دوري (تحليل الأعمال وهندسة البيانات): المسؤولية عن منطق دعم القرار وجودة البيانات، وبناء خط البيانات الذي يحوّل ملفات الخطط وكتالوج المقررات إلى بيانات منظمة، وهو مفعّل الآن لكل تخصصات جامعة الإمام (48 تخصصًا)، وكتابة مدقق اكتشف 4 أخطاء في ملفات الجامعة نفسها.
+- دوري (تحليل الأعمال وهندسة البيانات): المسؤولية عن منطق دعم القرار وجودة البيانات، وبناء خط البيانات الذي يحوّل ملفات الخطط وكتالوج المقررات إلى بيانات منظمة، وإدخال 54 من أصل 57 خطة دراسية مفعّلة في الموقع، وكتابة مدقق اكتشف 4 أخطاء في ملفات الجامعة نفسها.
 - المشاركة في هاكاثون فَرق 2026 بخطة مدعومة باستبيان للطلاب، والتأهل إلى المرحلة الثانية (الورش) ضمن 169 فريقًا من 48 جامعة.
 
 ### أثر: متجر إلكتروني عربي
