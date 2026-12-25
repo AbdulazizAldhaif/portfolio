@@ -147,6 +147,8 @@ html[dir="rtl"] .ulink.ext::after{margin-left:0;margin-right:.5em}
 .foot{padding-bottom:28px}
 .foot-inner{padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:rgba(242,237,228,.55)}
 .foot-ar{font-family:var(--arabic);letter-spacing:0;font-size:10.5px}
+a.foot-ar{color:inherit;text-decoration:none}
+a.foot-ar:hover{color:var(--gold)}
 
 /* ============================================================
    Cinematic layer — GSAP + ScrollTrigger + Lenis
