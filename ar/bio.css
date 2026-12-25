@@ -1,0 +1,49 @@
+/* Bio page (/ar/): only what the shared /styles.css does not already cover */
+.lang-pill{display:inline-flex}
+a.lang-opt{text-decoration:none;display:inline-flex;align-items:center}
+a.lang-opt[aria-current],a.lang-opt[aria-current]:hover:not([aria-pressed="true"]){background:var(--gold);color:var(--bg)}
+
+.bio-photo{width:clamp(150px,44vw,200px);aspect-ratio:1;padding:9px;border:1px solid rgba(231,180,90,.45);background:rgba(231,180,90,.04);margin-top:58px;margin-bottom:auto}
+.bio-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.bio-hero .hero-meta{min-height:0}
+.hero-act{margin-top:24px;display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.btn svg{width:17px;height:17px;display:block;flex:none}
+.btn-main{height:46px;padding-block:0;background:var(--gold);color:var(--bg);border-color:var(--gold);font-weight:700}
+.btn-main:hover{background:transparent;color:var(--gold)}
+.btn:focus-visible{outline:1px solid var(--gold);outline-offset:3px}
+
+.about{padding-bottom:56px}
+.about-text{margin:22px 0 0;font-size:19px;line-height:1.95}
+
+.works{padding-bottom:56px}
+.work-grid{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.work{padding:24px 20px 22px;align-items:flex-start}
+.work>.case-logo{align-self:flex-start}
+.work>.work-num{position:absolute;z-index:0;top:4px;left:10px;font-family:var(--sans);font-weight:700;font-size:78px;line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(231,180,90,.2);pointer-events:none}
+.work-title{margin:20px 0 0;font-size:26px;font-weight:700;line-height:1.3}
+.work-latin{font-family:var(--sans);font-weight:600;font-size:18px;letter-spacing:-.01em;color:var(--gold);display:inline-block}
+.work-desc{margin:8px 0 0;font-size:14.5px;line-height:1.85;color:rgba(242,237,228,.8)}
+.work .stack{margin-top:14px}
+.work .cta{margin-top:auto;padding-top:20px}
+.work .btn{min-height:46px;padding-block:0}
+
+/* No quick-nav bar on this page, so the footer needs no room for it */
+.js .foot{padding-bottom:28px}
+
+@media (min-width:700px){.work-grid{grid-template-columns:1fr 1fr}}
+@media (min-width:1024px){
+  .bio-hero{grid-template-rows:auto auto auto 1fr;padding-top:max(96px,13vh)}
+  .bio-hero .bio-photo{grid-column:2;grid-row:1;width:clamp(200px,34vh,300px);margin:0}
+  .bio-hero .hero-stage{grid-row:1/5}
+  .bio-hero .hero-lede{grid-row:2;margin-top:34px}
+  .bio-hero .hero-meta{grid-row:3;margin-top:14px;font-size:13.5px}
+  .bio-hero .hero-act{grid-column:2;grid-row:4;align-self:end;margin-top:30px}
+  .about,.works{padding-bottom:88px}
+  .about-text{margin-top:34px;font-size:clamp(23px,2vw,28px);line-height:1.85;max-width:44em}
+  .work-grid{margin-top:30px}
+  .work{padding:34px 32px 32px}
+  .work>.work-num{font-size:104px;left:22px;top:14px}
+  .work-title{font-size:32px;margin-top:26px}
+  .work-latin{font-size:22px}
+  .work-desc{font-size:15.5px;max-width:42ch}
+}
