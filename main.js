@@ -98,6 +98,7 @@
     qnContact: { en: 'Contact', ar: 'تواصل' },
     qnTour: { en: 'Tour', ar: 'جولة' },
     replay: { en: 'Replay intro', ar: 'إعادة المقدمة' },
+    title: { en: 'Abdulaziz Aldhaif | عبدالعزيز الضيف — Business Analysis Portfolio', ar: 'عبدالعزيز الضيف | Abdulaziz Aldhaif — معرض أعمال في تحليل الأعمال' },
     name1: { en: 'Abdulaziz', ar: 'عبدالعزيز' },
     name2: { en: 'Aldhaif', ar: 'الضيف' },
     ghost: { en: 'عبدالعزيز الضيف', ar: 'Abdulaziz Aldhaif' },
@@ -126,10 +127,17 @@
 
   // Storage keys are versioned: bumping them re-runs the chooser + tour for everyone
   const LANG_KEY = 'siteLang.v2', TOUR_KEY = 'tourSeen.v2';
-  let lang = 'en', storedLang = null, tourSeen = false;
+  // Each language has its own URL. The page arrives in its language (/ar/ is generated from
+  // index.html and this file by tools/build-ar.mjs); the pill then swaps text and URL in place.
+  const PATHS = { en: '/', ar: '/ar/' };
+  const pathLang = () => (/^\/ar(\/|$)/.test(location.pathname) ? 'ar' : 'en');
+  let lang = doc.lang === 'ar' ? 'ar' : 'en', storedLang = null, tourSeen = false;
   try { storedLang = localStorage.getItem(LANG_KEY); tourSeen = localStorage.getItem(TOUR_KEY) === '1'; } catch (e) { /* private mode */ }
-  if (storedLang === 'ar') lang = 'ar';
-  const firstVisit = storedLang !== 'en' && storedLang !== 'ar';
+  const newVisitor = storedLang !== 'en' && storedLang !== 'ar';
+  // The Arabic link already answers the language question, so only / opens with the chooser
+  const firstVisit = newVisitor && lang === 'en';
+  const saveLang = (value) => { try { localStorage.setItem(LANG_KEY, value); } catch (e) { /* private mode */ } };
+  if (newVisitor && lang === 'ar') saveLang('ar');
   const markTourSeen = () => { try { localStorage.setItem(TOUR_KEY, '1'); } catch (e) { /* private mode */ } };
 
   // Guided tour copy (step 0 is the scroll demo card itself)
@@ -155,13 +163,16 @@
     doc.lang = next;
     doc.dir = next === 'ar' ? 'rtl' : 'ltr';
     doc.classList.toggle('ar', next === 'ar');
-    try { localStorage.setItem(LANG_KEY, next); } catch (e) { /* private mode */ }
+    saveLang(next);
+    document.title = T.title[next];
+    const canonical = $('link[rel="canonical"]'); // phones share this URL
+    canonical.href = new URL(PATHS[next], canonical.href).href;
 
     const setText = (sel, val) => $$(sel).forEach((el) => { el.textContent = val; });
     // Accent elements hold the *other* language: flip their lang/dir with the text
     const accent = (el) => { el.lang = next === 'ar' ? 'en' : 'ar'; el.dir = next === 'ar' ? 'ltr' : 'rtl'; };
     $$('.i18n-city').forEach((el) => { el.textContent = T.city[next]; accent(el); });
-    $$('.lang-opt').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === next)));
+    $$('.lang-opt').forEach((a) => { if (a.dataset.lang === next) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     $$('[data-cv-en]').forEach((a) => { a.href = next === 'ar' ? a.dataset.cvAr : a.dataset.cvEn; });
     setText('.i18n-cv', T.cv[next]);
     setText('.i18n-hint', T.hint[next]);
@@ -244,6 +255,7 @@
     cTag.textContent = T.contactTag[next];
     cTag.lang = next === 'ar' ? 'en' : 'ar';
     cTag.dir = next === 'ar' ? 'ltr' : 'rtl';
+    $('.portrait img').alt = T.name1[next] + ' ' + T.name2[next];
     $('.contact-title').textContent = T.talk[next];
     $('.contact-sub').textContent = T.sub[next];
 
@@ -299,16 +311,29 @@
     }
   }
 
-  if (lang === 'ar') applyLang('ar');
-
   const welcome = $('.welcome');
-  const bindLang = (handler) => $$('.lang-opt').forEach((b) => {
-    b.addEventListener('click', () => { if (b.dataset.lang !== lang) handler(b.dataset.lang); });
-  });
+  const bindLang = (handler) => {
+    $$('.lang-opt').forEach((a) => a.addEventListener('click', (e) => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; // opens its own tab
+      e.preventDefault();
+      const next = a.dataset.lang;
+      if (next === lang) return;
+      history.pushState(null, '', PATHS[next] + location.search);
+      handler(next);
+    }));
+    // Back and forward move between the two URLs (hash changes land here too)
+    window.addEventListener('popstate', () => { if (pathLang() !== lang) handler(pathLang()); });
+  };
+  // The chooser is not a page of its own, so its answer replaces the URL
+  const chooseLang = (choice) => {
+    if (choice !== lang) history.replaceState(null, '', PATHS[choice] + location.search);
+    applyLang(choice);
+  };
   $$('.replay-intro').forEach((b) => b.addEventListener('click', () => {
     try { localStorage.removeItem(LANG_KEY); localStorage.removeItem(TOUR_KEY); } catch (e) { /* private mode */ }
     window.scrollTo(0, 0);
-    location.reload();
+    if (lang === 'ar') location.href = PATHS.en; // the intro lives on the main page
+    else location.reload();
   }));
 
   if (reduceMotion || !window.gsap || !window.ScrollTrigger) {
@@ -316,7 +341,7 @@
     bindLang((next) => applyLang(next));
     if (welcome && firstVisit) {
       welcome.hidden = false;
-      $$('.welcome-btn', welcome).forEach((b) => b.addEventListener('click', () => { applyLang(b.dataset.lang); welcome.hidden = true; }));
+      $$('.welcome-btn', welcome).forEach((b) => b.addEventListener('click', () => { chooseLang(b.dataset.lang); welcome.hidden = true; }));
     }
     return;
   }
@@ -405,7 +430,7 @@
   heroTl.add(runTypewriter, 1.3);
 
   /* ---------- Guided tour: ring + card on each control, ends at the contact lanes ---------- */
-  let tourActive = false, tourPending = false;
+  let tourActive = false, tourPending = newVisitor && !firstVisit && !tourSeen;
   const nav = $('.quicknav');
   function runTour(fromStep) {
     const tour = $('.tour');
@@ -918,7 +943,7 @@
           .to(btn, { scale: 1.06, duration: 0.3, ease: 'power2.out' }, 0)
           .to(wipe, { scaleX: 1, duration: 0.55, ease: 'power3.inOut' }, 0.15)
           .add(() => {
-            applyLang(choice); // swap everything while the page is fully covered
+            chooseLang(choice); // swap everything while the page is fully covered
             tourPending = !tourSeen; // the scroll demo becomes step 0 of the tour
             gsap.set(inner, { autoAlpha: 0 });
             gsap.set(welcome, { backgroundColor: 'transparent' });

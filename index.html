@@ -7,6 +7,9 @@
 <meta name="description" content="Abdulaziz Aldhaif (عبدالعزيز الضيف): final-year Information Systems student at IMSIU turning messy processes into working bilingual systems. Business Analyst track · Riyadh.">
 <meta name="author" content="Abdulaziz Aldhaif">
 <link rel="canonical" href="https://abdulaziz-aldhaif.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://abdulaziz-aldhaif.vercel.app/">
+<link rel="alternate" hreflang="ar" href="https://abdulaziz-aldhaif.vercel.app/ar/">
+<link rel="alternate" hreflang="x-default" href="https://abdulaziz-aldhaif.vercel.app/">
 <meta name="google-site-verification" content="L47dxX90Kg7mIGV7fm0qPObxHTfRP4_Xq_wRXEAz0JU">
 <meta name="msvalidate.01" content="9334407C68649BD2F44912FEA5D60A53">
 <meta property="og:type" content="website">
@@ -33,8 +36,8 @@
   "@id": "https://abdulaziz-aldhaif.vercel.app/#profile",
   "url": "https://abdulaziz-aldhaif.vercel.app/",
   "name": "Abdulaziz Aldhaif | عبدالعزيز الضيف — Business Analysis Portfolio",
-  "inLanguage": ["en", "ar"],
-  "dateModified": "2026-12-25T05:26:03+03:00",
+  "inLanguage": "en",
+  "dateModified": "2026-12-26T07:48:35+03:00",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://abdulaziz-aldhaif.vercel.app/#person",
@@ -62,19 +65,22 @@
 <link rel="icon" href="/assets/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/spacegrotesk-var-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/ibmplexmono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/ibmplexsansarabic-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/ibmplexsansarabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<script>/* First visit only: the intro plays from the top, so the browser must not restore a
-   scroll position. Returning visitors keep normal restoration. */
-try{if(!localStorage.getItem('siteLang.v2'))history.scrollRestoration='manual'}catch(e){}</script>
-<link rel="stylesheet" href="styles.css">
+<link rel="preload" href="/assets/fonts/spacegrotesk-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ibmplexmono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ibmplexsansarabic-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ibmplexsansarabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<script>/* English page only. First visit: the intro plays from the top, so the browser must not
+   restore a scroll position. Returning readers who chose Arabic go to /ar/, unless they came
+   here from this site (they opened the English link on purpose). */
+try{if(document.documentElement.lang==='en'){var s=localStorage.getItem('siteLang.v2');
+if(!s)history.scrollRestoration='manual';
+else if(s==='ar'&&document.referrer.indexOf(location.origin+'/')!==0)location.replace('/ar/'+location.search+location.hash)}}catch(e){}</script>
+<link rel="stylesheet" href="/styles.css">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js" defer></script>
-<script src="main.js" defer></script>
+<script src="/main.js" defer></script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script src="/_vercel/insights/script.js" defer></script>
 </head>
@@ -91,10 +97,10 @@ try{if(!localStorage.getItem('siteLang.v2'))history.scrollRestoration='manual'}c
 
 <div class="topbar">
   <div class="lang-pill" role="group" aria-label="Language">
-    <button type="button" class="lang-opt" data-lang="en" lang="en" aria-pressed="true">EN</button>
-    <button type="button" class="lang-opt" data-lang="ar" lang="ar" aria-pressed="false">عربي</button>
+    <a class="lang-opt" href="/" hreflang="en" data-lang="en" lang="en" aria-current="page">EN</a>
+    <a class="lang-opt" href="/ar/" hreflang="ar" data-lang="ar" lang="ar">عربي</a>
   </div>
-  <a class="cv-btn" href="assets/cv/Abdulaziz-Aldhaif-CV-EN.pdf" target="_blank" rel="noreferrer" data-cv-en="assets/cv/Abdulaziz-Aldhaif-CV-EN.pdf" data-cv-ar="assets/cv/Abdulaziz-Aldhaif-CV-AR.pdf"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#cv-icon"/></svg><span class="i18n-cv">CV</span></a>
+  <a class="cv-btn" href="/assets/cv/Abdulaziz-Aldhaif-CV-EN.pdf" target="_blank" rel="noreferrer" data-cv-en="/assets/cv/Abdulaziz-Aldhaif-CV-EN.pdf" data-cv-ar="/assets/cv/Abdulaziz-Aldhaif-CV-AR.pdf"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#cv-icon"/></svg><span class="i18n-cv">CV</span></a>
 </div>
 
 <nav class="quicknav" aria-label="Sections">
@@ -169,7 +175,7 @@ try{if(!localStorage.getItem('siteLang.v2'))history.scrollRestoration='manual'}c
       <span class="ar-tag" lang="ar" dir="rtl">دراسة حالة</span>
     </div>
     <div class="case-title" data-reveal="60">
-      <span class="case-logo" aria-hidden="true"><img src="assets/logos/sahiifh.png" alt="" onerror="this.parentElement.remove()"></span>
+      <span class="case-logo" aria-hidden="true"><img src="/assets/logos/sahiifh.png" alt="" onerror="this.parentElement.remove()"></span>
       <h2>Sahifat Itma'inn</h2>
       <span class="case-ar" lang="ar" dir="rtl">صحيفة اطمئن</span>
     </div>
@@ -244,7 +250,7 @@ try{if(!localStorage.getItem('siteLang.v2'))history.scrollRestoration='manual'}c
       <span class="ar-tag" lang="ar" dir="rtl">دراسة حالة</span>
     </div>
     <div class="case-title" data-reveal="60">
-      <span class="case-logo" aria-hidden="true"><img src="assets/logos/eidaah.png" alt="" onerror="this.parentElement.remove()"></span>
+      <span class="case-logo" aria-hidden="true"><img src="/assets/logos/eidaah.png" alt="" onerror="this.parentElement.remove()"></span>
       <h2>Eidaah</h2>
       <span class="case-ar" lang="ar" dir="rtl">إيضاح</span>
     </div>
@@ -284,7 +290,7 @@ try{if(!localStorage.getItem('siteLang.v2'))history.scrollRestoration='manual'}c
       <span class="ar-tag" lang="ar" dir="rtl">دراسة حالة</span>
     </div>
     <div class="case-title" data-reveal="60">
-      <span class="case-logo" aria-hidden="true"><img src="assets/logos/masari.svg" alt="" onerror="this.parentElement.remove()"></span>
+      <span class="case-logo" aria-hidden="true"><img src="/assets/logos/masari.svg" alt="" onerror="this.parentElement.remove()"></span>
       <h2>Masari</h2>
       <span class="case-ar" lang="ar" dir="rtl">مساري</span>
     </div>
@@ -358,7 +364,7 @@ try{if(!localStorage.getItem('siteLang.v2'))history.scrollRestoration='manual'}c
     </div>
     <div class="contact-head" data-reveal="60">
       <div class="portrait">
-        <img src="assets/portrait.jpg" alt="Abdulaziz Aldhaif" width="84" height="84" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'">
+        <img src="/assets/portrait.jpg" alt="Abdulaziz Aldhaif" width="84" height="84" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'">
       </div>
       <div>
         <h2 class="contact-title">Talk to me</h2>
@@ -401,10 +407,10 @@ try{if(!localStorage.getItem('siteLang.v2'))history.scrollRestoration='manual'}c
       <a class="icon-link" href="mailto:abdulaziz.aldhif@gmail.com" aria-label="Email">
         <svg viewBox="0 0 24 24" role="img" aria-hidden="true" focusable="false"><path d="M1.5 4.5h21a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-21a1 1 0 0 1-1-1v-13a1 1 0 0 1 1-1zm10.5 8.2L21.3 6H2.7L12 12.7zm-9.5-4.6v9.4h19V8.1L12 15 2.5 8.1z"/></svg>
       </a>
-      <a class="icon-link" href="assets/cv/Abdulaziz-Aldhaif-CV-EN.pdf" target="_blank" rel="noreferrer" data-cv-en="assets/cv/Abdulaziz-Aldhaif-CV-EN.pdf" data-cv-ar="assets/cv/Abdulaziz-Aldhaif-CV-AR.pdf" aria-label="CV (PDF)">
+      <a class="icon-link" href="/assets/cv/Abdulaziz-Aldhaif-CV-EN.pdf" target="_blank" rel="noreferrer" data-cv-en="/assets/cv/Abdulaziz-Aldhaif-CV-EN.pdf" data-cv-ar="/assets/cv/Abdulaziz-Aldhaif-CV-AR.pdf" aria-label="CV (PDF)">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#cv-icon"/></svg>
       </a>
-      <a class="icon-link" href="assets/Abdulaziz-Aldhaif.vcf" download="Abdulaziz-Aldhaif.vcf" aria-label="Save contact">
+      <a class="icon-link" href="/assets/Abdulaziz-Aldhaif.vcf" download="Abdulaziz-Aldhaif.vcf" aria-label="Save contact">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#vcard-icon"/></svg>
       </a>
     </div>
@@ -416,7 +422,7 @@ try{if(!localStorage.getItem('siteLang.v2'))history.scrollRestoration='manual'}c
   <div class="foot-inner">
     <span>© 2026 ABDULAZIZ ALDHAIF</span>
     <button type="button" class="ulink replay-intro i18n-replay">Replay intro</button>
-    <a class="foot-ar" href="/ar/" lang="ar" dir="rtl">عبدالعزيز الضيف</a>
+    <span class="foot-ar" lang="ar" dir="rtl">عبدالعزيز الضيف</span>
   </div>
 </footer>
 

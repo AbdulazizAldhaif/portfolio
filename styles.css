@@ -24,6 +24,8 @@
 
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
+/* GSAP jumps to the top to measure, so native smoothing must be off or every position is wrong */
+html.gsap{scroll-behavior:auto}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
 a{color:var(--gold)}
 a:hover{color:var(--ink)}
@@ -147,8 +149,6 @@ html[dir="rtl"] .ulink.ext::after{margin-left:0;margin-right:.5em}
 .foot{padding-bottom:28px}
 .foot-inner{padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:rgba(242,237,228,.55)}
 .foot-ar{font-family:var(--arabic);letter-spacing:0;font-size:10.5px}
-a.foot-ar{color:inherit;text-decoration:none}
-a.foot-ar:hover{color:var(--gold)}
 
 /* ============================================================
    Cinematic layer — GSAP + ScrollTrigger + Lenis
@@ -222,12 +222,11 @@ html.ar .progress-fill{transform-origin:100% 50%}
 
 /* Fixed language pill + CV button (always reachable) */
 .topbar{position:fixed;top:14px;inset-inline-end:16px;z-index:78;display:flex;align-items:center;gap:8px}
-.lang-pill{display:none;border:1px solid rgba(231,180,90,.5);background:rgba(18,16,12,.75)}
-.js .lang-pill{display:inline-flex}
-.lang-opt{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;line-height:1;padding:9px 11px;background:none;border:0;color:rgba(242,237,228,.7);cursor:pointer;transition:background-color .18s cubic-bezier(.33,1,.68,1),color .18s cubic-bezier(.33,1,.68,1)}
+.lang-pill{display:inline-flex;border:1px solid rgba(231,180,90,.5);background:rgba(18,16,12,.75)}
+.lang-opt{display:inline-flex;align-items:center;text-decoration:none;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;line-height:1;padding:9px 11px;background:none;border:0;color:rgba(242,237,228,.7);cursor:pointer;transition:background-color .18s cubic-bezier(.33,1,.68,1),color .18s cubic-bezier(.33,1,.68,1)}
 .lang-opt[lang="ar"]{font-family:var(--arabic);font-size:12.5px;letter-spacing:0;padding:7px 11px 8px}
-.lang-opt[aria-pressed="true"]{background:var(--gold);color:var(--bg)}
-.lang-opt:hover:not([aria-pressed="true"]){color:var(--gold)}
+.lang-opt[aria-current]{background:var(--gold);color:var(--bg)}
+.lang-opt:hover:not([aria-current]){color:var(--gold)}
 .lang-opt:focus-visible{outline:1px solid var(--gold);outline-offset:2px}
 .cv-btn{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;line-height:1;padding:9px 11px;border:1px solid rgba(231,180,90,.5);background:rgba(18,16,12,.75);color:var(--gold);text-decoration:none;transition:background-color .18s cubic-bezier(.33,1,.68,1),color .18s cubic-bezier(.33,1,.68,1)}
 .cv-btn svg{width:15px;height:15px;display:block;flex:none}

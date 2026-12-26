@@ -6,8 +6,8 @@ His name in Arabic is عبدالعزيز الضيف, also written عبد الع�
 
 ## Profiles
 
-- [Portfolio](https://abdulaziz-aldhaif.vercel.app/): selected work, in English and Arabic
-- [About him in Arabic (نبذة عن عبدالعزيز الضيف)](https://abdulaziz-aldhaif.vercel.app/ar/)
+- [Portfolio in English](https://abdulaziz-aldhaif.vercel.app/): selected work
+- [Portfolio in Arabic (عبدالعزيز الضيف)](https://abdulaziz-aldhaif.vercel.app/ar/): the same site in Arabic
 - [LinkedIn](https://www.linkedin.com/in/abdulaziz-aldhaif/)
 - [GitHub](https://github.com/AbdulazizAldhaif)
 - [CV in English (PDF)](https://abdulaziz-aldhaif.vercel.app/assets/cv/Abdulaziz-Aldhaif-CV-EN.pdf)
