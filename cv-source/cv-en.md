@@ -6,9 +6,20 @@ Riyadh, Saudi Arabia · Open to relocation · [+966 59 092 0825](tel:+9665909208
 
 ## OBJECTIVE
 
-Final-year Information Systems student at IMSIU seeking a 15-week co-op starting 17 January 2027 in business analysis, data, and business intelligence, bringing hands-on requirements, process-design, and delivery experience from four shipped products.
+Final-year Information Systems student at IMSIU seeking a co-op of at least 15 weeks, starting 17 January 2027, in business analysis, data, and business intelligence, bringing hands-on requirements, process-design, and delivery experience from four shipped products.
 
 ## EXPERIENCE
+
+### Business Analyst & Data Engineer, Masari (student team of 4)
+
+Aug 2026 – Present
+
+[masariplan.com](https://masariplan.com/)
+
+- Team-built tool that turns IMSIU study plans into an interactive prerequisite map with what-if planning: deferring courses, summer terms, and credit-hour caps.
+- Owned the decision-support logic and data quality; built the pipeline that turns the university's plan PDFs and course catalog into structured data, and used it to add 54 of the 57 study plans now live; wrote a validator that caught 4 errors in the university's own files.
+- Also built student accounts that sync progress across devices, an installable version that opens saved plans offline, and an admin page for reviewing the errors students report.
+- Entered FARQ Hackathon 2026 with a plan backed by a student survey; selected for the second (workshop) phase as one of 169 teams from 48 universities.
 
 ### Technical Lead (volunteer), Sahifat Itma'inn
 
@@ -43,16 +54,6 @@ Enjaz Club AI Team project · [eidaah.vercel.app](https://eidaah.vercel.app/)
 
 - Team-built platform that turns uploaded slides and PDFs into topics with summaries, key terms, and interactive questions (React, FastAPI, Supabase).
 - My contribution: built the front end of version 1, proposed the customizable study sequence, implemented the redesigned file analyzer, and designed the 13-table database with its access rules.
-
-### Masari (مساري): study-plan and graduation planner
-
-Aug 2026 – Present
-
-Team of 4 · [masariplan.com](https://masariplan.com/)
-
-- Team-built tool that turns IMSIU study plans into an interactive prerequisite map with what-if planning: deferring courses, summer terms, and credit-hour caps.
-- My role (business analysis and data engineering): owned the decision-support logic and data quality; built the pipeline that turns the university's plan PDFs and course catalog into structured data, and used it to add 54 of the 57 study plans now live; wrote a validator that caught 4 errors in the university's own files.
-- Entered FARQ Hackathon 2026 with a plan backed by a student survey; selected for the second (workshop) phase as one of 169 teams from 48 universities.
 
 ### Athar (أثر): Arabic e-commerce storefront
 
