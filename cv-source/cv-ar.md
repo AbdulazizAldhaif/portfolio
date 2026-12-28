@@ -90,11 +90,11 @@
 
 ## المهارات
 
-**تحليل الأعمال:** استخلاص المتطلبات وتحليلها، قصص المستخدمين، تصميم العمليات، نمذجة البيانات، التواصل مع أصحاب المصلحة، التوثيق، دعم القرار.
+**تحليل الأعمال:** استخلاص المتطلبات وتحليلها وتوثيقها، قصص المستخدمين، معايير القبول، تصميم العمليات (BPMN)، نمذجة البيانات، التواصل مع أصحاب المصلحة، دعم القرار.
 
 **البيانات وذكاء الأعمال:** Power BI, Microsoft Excel, SQL, Tableau.
 
-**البرمجة والأدوات:** Java, Python, JavaScript, PHP, HTML/CSS · التطوير المدعوم بالذكاء الاصطناعي (Claude, Gemini) · Git & GitHub · Supabase · Figma · Odoo ERP · Microsoft Project
+**البرمجة والأدوات:** Java, Python, JavaScript, PHP, HTML/CSS · التطوير المدعوم بالذكاء الاصطناعي (Claude Code, Gemini) · Git & GitHub · Supabase · Figma · Odoo ERP · Microsoft Project
 
 ## اللغات والاهتمامات
 

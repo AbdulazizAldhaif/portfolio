@@ -90,11 +90,11 @@ Graduating Jun 2027
 
 ## SKILLS
 
-**Business analysis:** requirements elicitation and analysis, user stories, process design, data modeling, stakeholder communication, documentation, decision support.
+**Business analysis:** requirements elicitation, analysis, and documentation, user stories, acceptance criteria, process design (BPMN), data modeling, stakeholder communication, decision support.
 
 **Data and BI:** Power BI, Microsoft Excel, SQL, Tableau.
 
-**Programming and tools:** Java, Python, JavaScript, PHP, HTML/CSS · AI-assisted development (Claude, Gemini) · Git & GitHub · Supabase · Figma · Odoo ERP · Microsoft Project
+**Programming and tools:** Java, Python, JavaScript, PHP, HTML/CSS · AI-assisted development (Claude Code, Gemini) · Git & GitHub · Supabase · Figma · Odoo ERP · Microsoft Project
 
 ## LANGUAGES & INTERESTS
 
