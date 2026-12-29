@@ -27,10 +27,10 @@ Mar 2026 – Present
 
 Riyadh (Remote) · [sahiifh-newspaper.vercel.app](https://sahiifh-newspaper.vercel.app/)
 
-- Analyzed how a 34-member volunteer newsroom actually works, then redesigned its coordination as a 10-station editorial pipeline (writing, sharia review, proofreading, translation, design, with approval steps between them), replacing spreadsheets and chat groups.
+- Analyzed how a 34-member volunteer newsroom works and replaced its fixed monthly schedule, where one late member could delay everyone after them, with a 10-station editorial pipeline (writing, sharia review, proofreading, translation, design, and approvals) that adjusts the next stage when work is early or late.
 - Translated business needs into user stories for a bilingual platform (42 screens in Arabic and English), designed it in Figma, and delivered it end to end using AI-assisted development (Next.js, Supabase).
 - Defined the organization's roles-and-permissions policy, including how admin-created custom roles inherit safely from built-in ones.
-- Ran requirement discussions with the newspaper's leadership and department heads, turning vague requests into measurable criteria, and built their feedback into the platform before rollout.
+- Ran requirement discussions with the newspaper's leadership and section leads, turning vague requests into measurable criteria, and built their feedback into the platform before rollout.
 
 ### AI Team Member, Enjaz Club, IMSIU
 
